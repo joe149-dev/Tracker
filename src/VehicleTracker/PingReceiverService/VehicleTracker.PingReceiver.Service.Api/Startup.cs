@@ -1,8 +1,4 @@
-﻿using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
-using MediatR;
+﻿using MediatR;
 using Microsoft.AspNetCore.Builder;
 using Microsoft.AspNetCore.Hosting;
 using Microsoft.AspNetCore.Http;
@@ -10,8 +6,8 @@ using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.Formatters;
 using Microsoft.Extensions.Configuration;
 using Microsoft.Extensions.DependencyInjection;
-using VehicleTracker.PingReceiver.Service.Api.Configurations;
 using Swashbuckle.AspNetCore.Swagger;
+using VehicleTracker.PingReceiver.Service.Api.Configurations;
 using VehicleTracker.PingReceiver.Infra.CrossCutting.IoC;
 
 namespace VehicleTracker.PingReceiver.Service.Api
@@ -54,8 +50,6 @@ namespace VehicleTracker.PingReceiver.Service.Api
                 .SetCompatibilityVersion(CompatibilityVersion.Version_2_2);
 
             services.AddAutoMapperSetup();
-
-
 
             services.AddSwaggerGen(s =>
             {
@@ -103,8 +97,7 @@ namespace VehicleTracker.PingReceiver.Service.Api
             app.UseHttpsRedirection();
             app.UseMvc();
 
-
-
+;
             app.UseSwagger();
             app.UseSwaggerUI(s =>
             {
@@ -122,4 +115,6 @@ namespace VehicleTracker.PingReceiver.Service.Api
 
 
     }
+
 }
+
